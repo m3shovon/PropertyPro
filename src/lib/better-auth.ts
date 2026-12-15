@@ -232,7 +232,14 @@ export const auth = betterAuth({
   // as well because it is what the browser bundle is built against, and the two
   // are allowed to differ (a reverse proxy, a custom domain).
   trustedOrigins: Array.from(
-    new Set([APP_BASE_URL, process.env.NEXT_PUBLIC_APP_URL].filter(Boolean))
+    new Set(
+      [
+        APP_BASE_URL,
+        process.env.NEXT_PUBLIC_APP_URL,
+        process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : undefined,
+        "https://*.vercel.app",
+      ].filter(Boolean)
+    )
   ) as string[],
 
   databaseHooks: {
