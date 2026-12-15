@@ -58,7 +58,7 @@ export async function appendApplicationFiles(
         continue;
       }
 
-      const absolutePath = path.join(applicationRoot, relativePath);
+      const absolutePath = path.join(/*turbopackIgnore: true*/ applicationRoot, relativePath);
       const stats = await lstat(absolutePath);
       const entryName = `${toSafeArchivePath(archiveRoot)}/${toSafeArchivePath(
         posixRelativePath,
