@@ -27,7 +27,7 @@ import { hasRequiredDatabaseCredentials } from "@/lib/payments/gateway-readiness
  * Must match the version pinned by the installed `stripe` SDK — bump this
  * whenever the SDK is upgraded.
  */
-export const STRIPE_API_VERSION: Stripe.LatestApiVersion = "2026-07-29.dahlia";
+export const STRIPE_API_VERSION: Stripe.LatestApiVersion = "2026-08-26.dahlia";
 const CACHE_TTL_MS = 60 * 1000;
 
 export interface ResolvedGatewayConfig {
