@@ -1,0 +1,17 @@
+# Single-package repo — no monorepo packages. The "packages" field is required
+# by pnpm <11 whenever this file exists (older versions treat it as workspace-only
+# config and fail with "packages field missing or empty"); pnpm 11 reads the file
+# for settings like allowBuilds regardless. Keep "." here so both agree.
+packages:
+  - "."
+
+allowBuilds:
+  core-js: true
+  esbuild: true
+  sharp: true
+  unrs-resolver: true
+
+# Nixpacks v1.41 deploys this lockfile with pnpm 9, which reads overrides from
+# package.json. Keep this pnpm 11 setting in sync with package.json#pnpm.overrides.
+overrides:
+  exceljs>uuid: ^11.1.1

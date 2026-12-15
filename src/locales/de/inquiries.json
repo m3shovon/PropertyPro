@@ -1,0 +1,75 @@
+{
+  "inquiries.header.title": "Anfragen",
+  "inquiries.header.subtitle": "Nachrichten aus dem Kontaktformular der Website",
+
+  "inquiries.actions.refresh": "Aktualisieren",
+  "inquiries.actions.view": "Ansehen",
+  "inquiries.actions.close": "Als erledigt markieren",
+  "inquiries.actions.markSpam": "Als Spam markieren",
+  "inquiries.actions.delete": "Löschen",
+  "inquiries.actions.cancel": "Abbrechen",
+  "inquiries.actions.retry": "Erneut versuchen",
+  "inquiries.actions.back": "Zurück zu den Anfragen",
+  "inquiries.actions.send": "Antwort senden",
+  "inquiries.actions.sending": "Wird gesendet…",
+
+  "inquiries.search.placeholder": "Name, E-Mail, Nachricht oder Referenz suchen…",
+  "inquiries.filter.status.all": "Alle Status",
+  "inquiries.filter.topic.all": "Alle Themen",
+
+  "inquiries.stats.total.title": "Anfragen gesamt",
+  "inquiries.stats.total.description": "Alles, was über die Website eingeht",
+  "inquiries.stats.new.title": "Unbeantwortet",
+  "inquiries.stats.new.description": "Hat noch niemand übernommen",
+  "inquiries.stats.replied.title": "Beantwortet",
+  "inquiries.stats.replied.description": "Per E-Mail beantwortet",
+  "inquiries.stats.closed.title": "Erledigt",
+  "inquiries.stats.closed.description": "Bearbeitet und archiviert",
+
+  "inquiries.status.new": "Neu",
+  "inquiries.status.in_progress": "In Bearbeitung",
+  "inquiries.status.replied": "Beantwortet",
+  "inquiries.status.closed": "Erledigt",
+  "inquiries.status.spam": "Spam",
+
+  "inquiries.topic.general": "Allgemeine Anfrage",
+  "inquiries.topic.tour": "Besichtigung buchen",
+  "inquiries.topic.application": "Hilfe zur Bewerbung",
+  "inquiries.topic.maintenance": "Frage zur Instandhaltung",
+  "inquiries.topic.partnership": "Partnerschaft",
+
+  "inquiries.table.sender": "Von",
+  "inquiries.table.message": "Nachricht",
+  "inquiries.table.status": "Status",
+  "inquiries.table.received": "Eingegangen",
+  "inquiries.table.actions": "Aktionen",
+  "inquiries.table.replyCount": "{count} Antworten gesendet",
+
+  "inquiries.empty.title": "Noch keine Anfragen",
+  "inquiries.empty.description": "Nachrichten aus dem Kontaktformular der Website landen hier.",
+
+  "inquiries.error.fetch": "Anfragen konnten nicht geladen werden",
+  "inquiries.error.update": "Diese Anfrage konnte nicht aktualisiert werden",
+  "inquiries.error.delete": "Diese Anfrage konnte nicht gelöscht werden",
+  "inquiries.error.reply": "Die Antwort konnte nicht gesendet werden",
+
+  "inquiries.toast.updated": "Anfrage aktualisiert",
+  "inquiries.toast.deleted": "Anfrage gelöscht",
+  "inquiries.toast.replied": "Antwort gesendet",
+  "inquiries.toast.replyNotDelivered": "Antwort gespeichert, aber die E-Mail konnte nicht zugestellt werden",
+
+  "inquiries.detail.message": "Die Nachricht",
+  "inquiries.detail.thread": "Antworten",
+  "inquiries.detail.noReplies": "Noch keine Antwort gesendet.",
+  "inquiries.detail.replyPlaceholder": "Antwort schreiben — sie geht direkt in das Postfach…",
+  "inquiries.detail.replyHint": "Geht an {email}",
+  "inquiries.detail.contact": "Kontaktdaten",
+  "inquiries.detail.property": "Objekt",
+  "inquiries.detail.received": "Eingegangen",
+  "inquiries.detail.statusTitle": "Status",
+  "inquiries.detail.emailFailed": "Versand fehlgeschlagen",
+  "inquiries.detail.staffFallback": "Teammitglied",
+
+  "inquiries.delete.title": "Diese Anfrage löschen?",
+  "inquiries.delete.description": "Die Nachricht verschwindet für alle aus dem Posteingang. Das lässt sich nicht rückgängig machen."
+}

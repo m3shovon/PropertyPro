@@ -1,0 +1,75 @@
+{
+  "inquiries.header.title": "الاستفسارات",
+  "inquiries.header.subtitle": "الرسائل الواردة من نموذج التواصل في الموقع",
+
+  "inquiries.actions.refresh": "تحديث",
+  "inquiries.actions.view": "عرض",
+  "inquiries.actions.close": "وضع علامة كمغلق",
+  "inquiries.actions.markSpam": "وضع علامة كرسالة مزعجة",
+  "inquiries.actions.delete": "حذف",
+  "inquiries.actions.cancel": "إلغاء",
+  "inquiries.actions.retry": "إعادة المحاولة",
+  "inquiries.actions.back": "العودة إلى الاستفسارات",
+  "inquiries.actions.send": "إرسال الرد",
+  "inquiries.actions.sending": "جارٍ الإرسال…",
+
+  "inquiries.search.placeholder": "ابحث بالاسم أو البريد أو الرسالة أو الرقم المرجعي…",
+  "inquiries.filter.status.all": "جميع الحالات",
+  "inquiries.filter.topic.all": "جميع المواضيع",
+
+  "inquiries.stats.total.title": "إجمالي الاستفسارات",
+  "inquiries.stats.total.description": "كل ما ورد من الموقع",
+  "inquiries.stats.new.title": "بانتظار الرد",
+  "inquiries.stats.new.description": "لم يتولَّها أحد بعد",
+  "inquiries.stats.replied.title": "تم الرد",
+  "inquiries.stats.replied.description": "تمت الإجابة عبر البريد",
+  "inquiries.stats.closed.title": "مغلقة",
+  "inquiries.stats.closed.description": "تمت المعالجة والأرشفة",
+
+  "inquiries.status.new": "جديد",
+  "inquiries.status.in_progress": "قيد المعالجة",
+  "inquiries.status.replied": "تم الرد",
+  "inquiries.status.closed": "مغلق",
+  "inquiries.status.spam": "مزعج",
+
+  "inquiries.topic.general": "استفسار عام",
+  "inquiries.topic.tour": "حجز جولة",
+  "inquiries.topic.application": "مساعدة في الطلب",
+  "inquiries.topic.maintenance": "سؤال عن الصيانة",
+  "inquiries.topic.partnership": "شراكة",
+
+  "inquiries.table.sender": "من",
+  "inquiries.table.message": "الرسالة",
+  "inquiries.table.status": "الحالة",
+  "inquiries.table.received": "تاريخ الورود",
+  "inquiries.table.actions": "الإجراءات",
+  "inquiries.table.replyCount": "تم إرسال {count} رد",
+
+  "inquiries.empty.title": "لا توجد استفسارات بعد",
+  "inquiries.empty.description": "الرسائل المُرسلة عبر نموذج التواصل تظهر هنا.",
+
+  "inquiries.error.fetch": "تعذّر تحميل الاستفسارات",
+  "inquiries.error.update": "تعذّر تحديث هذا الاستفسار",
+  "inquiries.error.delete": "تعذّر حذف هذا الاستفسار",
+  "inquiries.error.reply": "تعذّر إرسال الرد",
+
+  "inquiries.toast.updated": "تم تحديث الاستفسار",
+  "inquiries.toast.deleted": "تم حذف الاستفسار",
+  "inquiries.toast.replied": "تم إرسال الرد",
+  "inquiries.toast.replyNotDelivered": "تم حفظ الرد، لكن تعذّر تسليم البريد",
+
+  "inquiries.detail.message": "نص الرسالة",
+  "inquiries.detail.thread": "الردود",
+  "inquiries.detail.noReplies": "لم يتم إرسال أي رد بعد.",
+  "inquiries.detail.replyPlaceholder": "اكتب ردك — سيصل مباشرة إلى بريده…",
+  "inquiries.detail.replyHint": "سيُرسل إلى {email}",
+  "inquiries.detail.contact": "بيانات التواصل",
+  "inquiries.detail.property": "العقار",
+  "inquiries.detail.received": "تاريخ الورود",
+  "inquiries.detail.statusTitle": "الحالة",
+  "inquiries.detail.emailFailed": "فشل الإرسال",
+  "inquiries.detail.staffFallback": "أحد أعضاء الفريق",
+
+  "inquiries.delete.title": "حذف هذا الاستفسار؟",
+  "inquiries.delete.description": "ستُزال الرسالة من صندوق الوارد للجميع، ولا يمكن التراجع عن ذلك."
+}

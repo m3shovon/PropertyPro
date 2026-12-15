@@ -1,0 +1,75 @@
+{
+  "inquiries.header.title": "Consultas",
+  "inquiries.header.subtitle": "Mensajes enviados desde el formulario de contacto del sitio web",
+
+  "inquiries.actions.refresh": "Actualizar",
+  "inquiries.actions.view": "Ver",
+  "inquiries.actions.close": "Marcar como cerrada",
+  "inquiries.actions.markSpam": "Marcar como spam",
+  "inquiries.actions.delete": "Eliminar",
+  "inquiries.actions.cancel": "Cancelar",
+  "inquiries.actions.retry": "Reintentar",
+  "inquiries.actions.back": "Volver a consultas",
+  "inquiries.actions.send": "Enviar respuesta",
+  "inquiries.actions.sending": "Enviando…",
+
+  "inquiries.search.placeholder": "Buscar nombre, correo, mensaje o referencia…",
+  "inquiries.filter.status.all": "Todos los estados",
+  "inquiries.filter.topic.all": "Todos los temas",
+
+  "inquiries.stats.total.title": "Consultas totales",
+  "inquiries.stats.total.description": "Todo lo recibido desde el sitio web",
+  "inquiries.stats.new.title": "Sin responder",
+  "inquiries.stats.new.description": "Nadie las ha atendido todavía",
+  "inquiries.stats.replied.title": "Respondidas",
+  "inquiries.stats.replied.description": "Contestadas por correo",
+  "inquiries.stats.closed.title": "Cerradas",
+  "inquiries.stats.closed.description": "Atendidas y archivadas",
+
+  "inquiries.status.new": "Nueva",
+  "inquiries.status.in_progress": "En curso",
+  "inquiries.status.replied": "Respondida",
+  "inquiries.status.closed": "Cerrada",
+  "inquiries.status.spam": "Spam",
+
+  "inquiries.topic.general": "Consulta general",
+  "inquiries.topic.tour": "Reservar una visita",
+  "inquiries.topic.application": "Ayuda con la solicitud",
+  "inquiries.topic.maintenance": "Pregunta de mantenimiento",
+  "inquiries.topic.partnership": "Colaboración",
+
+  "inquiries.table.sender": "De",
+  "inquiries.table.message": "Mensaje",
+  "inquiries.table.status": "Estado",
+  "inquiries.table.received": "Recibida",
+  "inquiries.table.actions": "Acciones",
+  "inquiries.table.replyCount": "{count} respuestas enviadas",
+
+  "inquiries.empty.title": "Aún no hay consultas",
+  "inquiries.empty.description": "Los mensajes enviados desde el formulario de contacto aparecen aquí.",
+
+  "inquiries.error.fetch": "No se pudieron cargar las consultas",
+  "inquiries.error.update": "No se pudo actualizar esta consulta",
+  "inquiries.error.delete": "No se pudo eliminar esta consulta",
+  "inquiries.error.reply": "No se pudo enviar la respuesta",
+
+  "inquiries.toast.updated": "Consulta actualizada",
+  "inquiries.toast.deleted": "Consulta eliminada",
+  "inquiries.toast.replied": "Respuesta enviada",
+  "inquiries.toast.replyNotDelivered": "Respuesta guardada, pero no se pudo entregar el correo",
+
+  "inquiries.detail.message": "Su mensaje",
+  "inquiries.detail.thread": "Respuestas",
+  "inquiries.detail.noReplies": "Todavía no se ha enviado ninguna respuesta.",
+  "inquiries.detail.replyPlaceholder": "Escribe tu respuesta — llega directo a su bandeja de entrada…",
+  "inquiries.detail.replyHint": "Se envía a {email}",
+  "inquiries.detail.contact": "Datos de contacto",
+  "inquiries.detail.property": "Propiedad",
+  "inquiries.detail.received": "Recibida",
+  "inquiries.detail.statusTitle": "Estado",
+  "inquiries.detail.emailFailed": "Error de envío",
+  "inquiries.detail.staffFallback": "Miembro del equipo",
+
+  "inquiries.delete.title": "¿Eliminar esta consulta?",
+  "inquiries.delete.description": "El mensaje se quita de la bandeja para todos. Esta acción no se puede deshacer."
+}

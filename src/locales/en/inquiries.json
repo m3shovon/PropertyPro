@@ -1,0 +1,75 @@
+{
+  "inquiries.header.title": "Inquiries",
+  "inquiries.header.subtitle": "Messages people send from the website contact form",
+
+  "inquiries.actions.refresh": "Refresh",
+  "inquiries.actions.view": "View",
+  "inquiries.actions.close": "Mark as closed",
+  "inquiries.actions.markSpam": "Mark as spam",
+  "inquiries.actions.delete": "Delete",
+  "inquiries.actions.cancel": "Cancel",
+  "inquiries.actions.retry": "Try again",
+  "inquiries.actions.back": "Back to inquiries",
+  "inquiries.actions.send": "Send reply",
+  "inquiries.actions.sending": "Sending…",
+
+  "inquiries.search.placeholder": "Search name, email, message or reference…",
+  "inquiries.filter.status.all": "All statuses",
+  "inquiries.filter.topic.all": "All topics",
+
+  "inquiries.stats.total.title": "Total inquiries",
+  "inquiries.stats.total.description": "Everything received from the website",
+  "inquiries.stats.new.title": "Awaiting reply",
+  "inquiries.stats.new.description": "Nobody has picked these up yet",
+  "inquiries.stats.replied.title": "Replied",
+  "inquiries.stats.replied.description": "Answered by email",
+  "inquiries.stats.closed.title": "Closed",
+  "inquiries.stats.closed.description": "Handled and archived",
+
+  "inquiries.status.new": "New",
+  "inquiries.status.in_progress": "In progress",
+  "inquiries.status.replied": "Replied",
+  "inquiries.status.closed": "Closed",
+  "inquiries.status.spam": "Spam",
+
+  "inquiries.topic.general": "General inquiry",
+  "inquiries.topic.tour": "Booking a tour",
+  "inquiries.topic.application": "Application help",
+  "inquiries.topic.maintenance": "Maintenance question",
+  "inquiries.topic.partnership": "Partnership",
+
+  "inquiries.table.sender": "From",
+  "inquiries.table.message": "Message",
+  "inquiries.table.status": "Status",
+  "inquiries.table.received": "Received",
+  "inquiries.table.actions": "Actions",
+  "inquiries.table.replyCount": "{count} replies sent",
+
+  "inquiries.empty.title": "No inquiries yet",
+  "inquiries.empty.description": "Messages sent through the website contact form land here.",
+
+  "inquiries.error.fetch": "Failed to load inquiries",
+  "inquiries.error.update": "Failed to update this inquiry",
+  "inquiries.error.delete": "Failed to delete this inquiry",
+  "inquiries.error.reply": "Failed to send the reply",
+
+  "inquiries.toast.updated": "Inquiry updated",
+  "inquiries.toast.deleted": "Inquiry deleted",
+  "inquiries.toast.replied": "Reply sent",
+  "inquiries.toast.replyNotDelivered": "Reply saved, but the email could not be delivered",
+
+  "inquiries.detail.message": "Their message",
+  "inquiries.detail.thread": "Replies",
+  "inquiries.detail.noReplies": "No replies sent yet.",
+  "inquiries.detail.replyPlaceholder": "Write your reply — it goes straight to their inbox…",
+  "inquiries.detail.replyHint": "Sends to {email}",
+  "inquiries.detail.contact": "Contact details",
+  "inquiries.detail.property": "Property",
+  "inquiries.detail.received": "Received",
+  "inquiries.detail.statusTitle": "Status",
+  "inquiries.detail.emailFailed": "Email failed",
+  "inquiries.detail.staffFallback": "Team member",
+
+  "inquiries.delete.title": "Delete this inquiry?",
+  "inquiries.delete.description": "The message is removed from the inbox for everyone. This cannot be undone."
+}

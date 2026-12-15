@@ -1,0 +1,75 @@
+{
+  "inquiries.header.title": "Demandes",
+  "inquiries.header.subtitle": "Messages envoyés depuis le formulaire de contact du site",
+
+  "inquiries.actions.refresh": "Actualiser",
+  "inquiries.actions.view": "Voir",
+  "inquiries.actions.close": "Marquer comme close",
+  "inquiries.actions.markSpam": "Marquer comme spam",
+  "inquiries.actions.delete": "Supprimer",
+  "inquiries.actions.cancel": "Annuler",
+  "inquiries.actions.retry": "Réessayer",
+  "inquiries.actions.back": "Retour aux demandes",
+  "inquiries.actions.send": "Envoyer la réponse",
+  "inquiries.actions.sending": "Envoi…",
+
+  "inquiries.search.placeholder": "Rechercher un nom, e-mail, message ou référence…",
+  "inquiries.filter.status.all": "Tous les statuts",
+  "inquiries.filter.topic.all": "Tous les sujets",
+
+  "inquiries.stats.total.title": "Demandes totales",
+  "inquiries.stats.total.description": "Tout ce qui arrive du site web",
+  "inquiries.stats.new.title": "En attente de réponse",
+  "inquiries.stats.new.description": "Personne ne les a encore prises en charge",
+  "inquiries.stats.replied.title": "Répondues",
+  "inquiries.stats.replied.description": "Traitées par e-mail",
+  "inquiries.stats.closed.title": "Closes",
+  "inquiries.stats.closed.description": "Traitées et archivées",
+
+  "inquiries.status.new": "Nouvelle",
+  "inquiries.status.in_progress": "En cours",
+  "inquiries.status.replied": "Répondue",
+  "inquiries.status.closed": "Close",
+  "inquiries.status.spam": "Spam",
+
+  "inquiries.topic.general": "Demande générale",
+  "inquiries.topic.tour": "Réserver une visite",
+  "inquiries.topic.application": "Aide au dossier",
+  "inquiries.topic.maintenance": "Question de maintenance",
+  "inquiries.topic.partnership": "Partenariat",
+
+  "inquiries.table.sender": "De",
+  "inquiries.table.message": "Message",
+  "inquiries.table.status": "Statut",
+  "inquiries.table.received": "Reçue",
+  "inquiries.table.actions": "Actions",
+  "inquiries.table.replyCount": "{count} réponses envoyées",
+
+  "inquiries.empty.title": "Aucune demande pour l'instant",
+  "inquiries.empty.description": "Les messages envoyés via le formulaire de contact arrivent ici.",
+
+  "inquiries.error.fetch": "Impossible de charger les demandes",
+  "inquiries.error.update": "Impossible de mettre à jour cette demande",
+  "inquiries.error.delete": "Impossible de supprimer cette demande",
+  "inquiries.error.reply": "Impossible d'envoyer la réponse",
+
+  "inquiries.toast.updated": "Demande mise à jour",
+  "inquiries.toast.deleted": "Demande supprimée",
+  "inquiries.toast.replied": "Réponse envoyée",
+  "inquiries.toast.replyNotDelivered": "Réponse enregistrée, mais l'e-mail n'a pas pu être remis",
+
+  "inquiries.detail.message": "Son message",
+  "inquiries.detail.thread": "Réponses",
+  "inquiries.detail.noReplies": "Aucune réponse envoyée pour l'instant.",
+  "inquiries.detail.replyPlaceholder": "Rédigez votre réponse — elle part directement dans sa boîte mail…",
+  "inquiries.detail.replyHint": "Envoyé à {email}",
+  "inquiries.detail.contact": "Coordonnées",
+  "inquiries.detail.property": "Bien",
+  "inquiries.detail.received": "Reçue",
+  "inquiries.detail.statusTitle": "Statut",
+  "inquiries.detail.emailFailed": "Échec de l'envoi",
+  "inquiries.detail.staffFallback": "Membre de l'équipe",
+
+  "inquiries.delete.title": "Supprimer cette demande ?",
+  "inquiries.delete.description": "Le message disparaît de la boîte de réception pour tout le monde. Action irréversible."
+}
